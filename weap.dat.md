@@ -1,3 +1,1 @@
-This file allows users to easily modify the weapons of the game.  It allows four variables to be modified, the weapon name which can be at max 6 characters long, the weapon_damage which is a variable that the explosion function uses to calculate the extent of the explosion, the max ammo of the weapon (how much the shop gives you), and a three character icon.
-
-In the future there will be an option to set the cost of ammo refills.
+This file allows users to easily modify the weapons of the game.  It allows four variables to be modified, the weapon name which can be at max 6 characters long, the weapon_damage which is a variable that the explosion function uses to calculate the extent of the explosion, the max ammo of the weapon (how much the shop gives you), a three character icon, the amount the weapon costs, and the weapon type.
