@@ -1,4 +1,4 @@
-#Weap.dat
+#weap.dat
 
 This file allows users to easily modify the weapons of the game.
 
