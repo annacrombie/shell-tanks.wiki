@@ -24,6 +24,9 @@ This file allows users to easily modify the weapons of the game.
 ####weapon_icon_r
 >This is the three-character, right facing icon of your weapon.  When you switch weapons in the game, an icon of the weapon appears, facing either right or left depending on what the angle of your cannon is set to.  Most characters that come in pairs, e.g. ( and ), { and }, [ and ], < and >, etc... will be flipped for the left facing icon.  For example, if you set the right facing icon to be `{{>` then the left facing icon will be `<}}`.
 
+####weapon_shot
+>This is the character used for the actual projectile.
+
 ####weapon_cost
 >This is simply how many points the weapon will cost in the shop.
 
